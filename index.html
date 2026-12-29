@@ -60,5 +60,6 @@ body{--ph:calc(min(100vw,560px)/2.2)}
 <div class="s" id="paused" hidden><h2>Paused</h2><button class="b" id="res">Carry on</button><div class="r"><button class="b k" id="snd">Turn sound off</button><button class="b k" id="home3">Leave the lift</button></div></div>
 </div>
 <div id="load"><div><p id="lt">Calling the lift</p><noscript><p style="max-width:32ch;margin-top:12px">This is only a file preview, so the game cannot run here. Open it in a web browser instead.</p></noscript><div id="lw"><div id="lb"></div></div></div></div>
+<script>addEventListener('error',function(e){var l=document.getElementById('load');if(l&&!l.hidden&&/webgl/i.test(e.message||''))document.getElementById('lt').textContent='This browser cannot show 3D graphics, so the game cannot start. Try Safari or Chrome, or restart the browser.'})</script>
 <script type="module" src="game.js"></script>
 <script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body></html>
